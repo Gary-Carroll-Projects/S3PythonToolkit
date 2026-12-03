@@ -7,6 +7,7 @@ This project demonstrates practical AWS SDK development, error handling, automat
 ## Features
 
 - List S3 buckets accessible to the configured AWS identity.
+- List S3 buckets accessible to the configured AWS identity.
 - Retrieve an individual bucket's name, creation date, and region.
 - Handle AWS service errors, including access-denied responses.
 - Run automated tests using mocked AWS responses without modifying real AWS resources.
