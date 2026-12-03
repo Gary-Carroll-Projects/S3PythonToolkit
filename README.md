@@ -120,4 +120,6 @@ The tests use Botocore Stubber to simulate AWS responses, including successful r
 
 ## Author
 
-Cloud support and AWS storage operations portfolio project.
+**Gary Carroll** — Cloud Support Engineer with 6 years of AWS support experience, specialising in storage and content delivery services.
+
+This project demonstrates practical Python, Boto3, Amazon S3, automated testing, and AWS troubleshooting skills.
